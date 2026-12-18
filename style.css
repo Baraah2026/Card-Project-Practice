@@ -1,0 +1,110 @@
+:root {
+    --background-color: rgb(75, 135, 75);
+}
+
+html, body {
+    height: 100%;
+    width:100%;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 80%;
+    margin: auto;
+    gap: 20px;
+}
+
+.card {
+    width: 450px;
+    height: 250px;
+    background: linear-gradient(#f8f8f8, #fff);
+    overflow: hidden;
+    box-shadow: 0 8px 16px -8px gray;
+    border-radius: 6px;
+    position: relative;
+}
+
+.card .left-info {
+    float: left;
+    width: 150px;
+    height: 100%;
+    background-color: var(--background-color);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+
+.card .left-info img {
+    height: 100px;
+    width: auto;
+}
+
+#user-level, .user-point {
+    color: white;
+    text-align: center;
+    text-transform: uppercase;
+    background: rgba(0, 0, 0, 0.25);
+    padding: 5px 10px;
+    border-radius: 100px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+
+.card .right-info {
+    width: calc(100% - 150px);
+    height: 100%;
+    float: right;
+}
+
+.card .right-info header h1 {
+    text-align: center;
+}
+
+#user-description {
+    padding: 0 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+}
+
+.card .right-info .linkedin-link {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+}
+
+.fa-linkedin-square {
+    font-size: 36px;
+}
+
+.fa-linkedin-square:hover {
+    color:red;
+}
+
+
+/* --- 1. Getting Started ---
+git clone <repo-url>             Download a repository from GitHub to your computer
+
+--- 2. Everyday Save & Upload ---
+git status                       Check modified files & which branch you are on
+git add .                        Stage all changed files for commit
+git commit -m "your message"     Save a snapshot locally with a short description
+git push                         Upload your commits to GitHub
+git pull                         Download the latest changes from GitHub
+
+--- 3. Working with Branches ---
+git branch                       List all branches (* shows your current branch)
+git checkout -b <new-branch>     Create AND switch to a new branch
+git checkout <branch-name>       Switch to an existing branch
+git push -u origin <branch-name> Push a brand-new branch to GitHub (first time only)
+
+--- 4. Merging Back to main ---
+git checkout main                Step 1: Switch to the receiving branch (main)
+git merge <branch-name>          Step 2: Merge your feature branch into main
+git push                         Step 3: Upload the updated main branch to GitHub */
